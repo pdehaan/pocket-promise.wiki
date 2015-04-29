@@ -44,3 +44,24 @@ function pretty (data) {
   "status": 1
 }
 ```
+
+---
+
+**NOTE:** If you only want to delete a single item (by `item_id`), you can use the `Pocket#delete()` API:
+```js
+pocket.delete({
+  item_id: 20646
+}).then(console.log).catch(console.error)
+```
+ 
+... which is just a pretty shorthand for:
+```js
+pocket.send({
+  actions: [
+    {
+      action: 'delete',
+      item_id: '20646'
+    }
+  ]
+})
+```
