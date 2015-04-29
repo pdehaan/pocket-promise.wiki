@@ -1,4 +1,4 @@
-The following snippet permanently deletes your last 10 Pocket items from your list using `Pocket#get()` and `Pocket#send()`:
+The following snippet permanently deletes your last 10 items from your Pocket list using `Pocket#get()` and `Pocket#send()`:
 
 ```js
 var Pocket = require('pocket-promise')
